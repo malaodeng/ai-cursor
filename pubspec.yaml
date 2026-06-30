@@ -1,0 +1,25 @@
+name: zhaosheng_tool
+description: 教培招生获客工具 - 安卓本地版（AI文案/海报/活码/线索CRM）
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  qr_flutter: ^4.1.0
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.1
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
